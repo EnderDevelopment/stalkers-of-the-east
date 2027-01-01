@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "stalker",
+  "version": "1.0.0",
+  "name": "The Stalker",
+  "description": "A three-state, non-aggressive uncanny visitor.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.enderdevelopment.stalker.StalkerMod"],
+    "client": ["com.enderdevelopment.stalker.StalkerClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
